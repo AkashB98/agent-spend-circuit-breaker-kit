@@ -1,0 +1,632 @@
+{
+  "events": [
+    {
+      "cost_usd": 0.12,
+      "t": 0.0,
+      "tool": "doc_read"
+    },
+    {
+      "cost_usd": 0.18,
+      "t": 12.0,
+      "tool": "web_search"
+    },
+    {
+      "cost_usd": 0.1,
+      "t": 24.0,
+      "tool": "sql_query"
+    },
+    {
+      "cost_usd": 0.22,
+      "t": 36.0,
+      "tool": "doc_read"
+    },
+    {
+      "cost_usd": 0.15,
+      "t": 48.0,
+      "tool": "web_search"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 60.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 61.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 62.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 63.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 64.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 65.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 66.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 67.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 68.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 69.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 70.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 71.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 72.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 73.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 74.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 75.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 76.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 77.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 78.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 79.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 80.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 81.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 82.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 83.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 84.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 85.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 86.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 87.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 88.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 89.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 90.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 91.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 92.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 93.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 94.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 95.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 96.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 97.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 98.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 99.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 100.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 101.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 102.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 103.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 104.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 105.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 106.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 107.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 108.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 109.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 110.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 111.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 112.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 113.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 114.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 115.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 116.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 117.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 118.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 119.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 120.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 121.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 122.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 123.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 124.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 125.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 126.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 127.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 128.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 129.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 130.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 131.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 132.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 133.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 134.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 135.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 136.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 137.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 138.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 139.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 140.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 141.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 142.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 143.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 144.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 145.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 146.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 147.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 148.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 149.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 150.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 151.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 152.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 153.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 154.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 155.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 156.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 157.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 158.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 159.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 160.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 161.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 162.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 163.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 164.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 165.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 166.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 167.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 168.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 169.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 170.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 171.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 172.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 173.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 174.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 175.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 176.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 177.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 178.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.25,
+      "t": 179.0,
+      "tool": "image_gen"
+    }
+  ],
+  "label": "runaway",
+  "runaway_start_index": 5,
+  "trace_id": "runaway-1"
+}
