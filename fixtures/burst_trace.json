@@ -1,0 +1,161 @@
+{
+  "events": [
+    {
+      "cost_usd": 0.12,
+      "t": 0.0,
+      "tool": "doc_read"
+    },
+    {
+      "cost_usd": 0.18,
+      "t": 14.0,
+      "tool": "web_search"
+    },
+    {
+      "cost_usd": 0.1,
+      "t": 29.0,
+      "tool": "sql_query"
+    },
+    {
+      "cost_usd": 0.15,
+      "t": 45.0,
+      "tool": "doc_read"
+    },
+    {
+      "cost_usd": 0.2,
+      "t": 60.0,
+      "tool": "web_search"
+    },
+    {
+      "cost_usd": 0.2,
+      "t": 120.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.2,
+      "t": 120.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.2,
+      "t": 120.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.2,
+      "t": 120.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.2,
+      "t": 120.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.2,
+      "t": 120.5,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.2,
+      "t": 120.5,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.2,
+      "t": 120.5,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.2,
+      "t": 120.5,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.2,
+      "t": 120.5,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.2,
+      "t": 121.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.2,
+      "t": 121.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.2,
+      "t": 121.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.2,
+      "t": 121.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.2,
+      "t": 121.0,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.2,
+      "t": 121.5,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.2,
+      "t": 121.5,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.2,
+      "t": 121.5,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.2,
+      "t": 121.5,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.2,
+      "t": 121.5,
+      "tool": "image_gen"
+    },
+    {
+      "cost_usd": 0.12,
+      "t": 140.0,
+      "tool": "doc_read"
+    },
+    {
+      "cost_usd": 0.15,
+      "t": 156.0,
+      "tool": "web_search"
+    },
+    {
+      "cost_usd": 0.1,
+      "t": 172.0,
+      "tool": "sql_query"
+    },
+    {
+      "cost_usd": 0.22,
+      "t": 188.0,
+      "tool": "code_exec"
+    },
+    {
+      "cost_usd": 0.08,
+      "t": 204.0,
+      "tool": "doc_read"
+    },
+    {
+      "cost_usd": 0.18,
+      "t": 220.0,
+      "tool": "web_search"
+    }
+  ],
+  "label": "burst",
+  "trace_id": "burst-1"
+}
