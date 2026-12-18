@@ -1,0 +1,590 @@
+{
+  "bundle_id": "normal-bundle",
+  "traces": [
+    {
+      "events": [
+        {
+          "cost_usd": 0.05,
+          "t": 0.0,
+          "tool": "image_gen"
+        },
+        {
+          "cost_usd": 0.15,
+          "t": 19.0,
+          "tool": "doc_read"
+        },
+        {
+          "cost_usd": 0.28,
+          "t": 30.0,
+          "tool": "doc_read"
+        },
+        {
+          "cost_usd": 0.15,
+          "t": 47.0,
+          "tool": "code_exec"
+        },
+        {
+          "cost_usd": 0.22,
+          "t": 64.0,
+          "tool": "image_gen"
+        },
+        {
+          "cost_usd": 0.05,
+          "t": 77.0,
+          "tool": "sql_query"
+        },
+        {
+          "cost_usd": 0.15,
+          "t": 90.0,
+          "tool": "doc_read"
+        },
+        {
+          "cost_usd": 0.22,
+          "t": 103.0,
+          "tool": "doc_read"
+        },
+        {
+          "cost_usd": 0.18,
+          "t": 118.0,
+          "tool": "image_gen"
+        },
+        {
+          "cost_usd": 0.1,
+          "t": 131.0,
+          "tool": "code_exec"
+        },
+        {
+          "cost_usd": 0.22,
+          "t": 142.0,
+          "tool": "image_gen"
+        },
+        {
+          "cost_usd": 0.12,
+          "t": 157.0,
+          "tool": "doc_read"
+        },
+        {
+          "cost_usd": 0.18,
+          "t": 174.0,
+          "tool": "web_search"
+        },
+        {
+          "cost_usd": 0.08,
+          "t": 187.0,
+          "tool": "sql_query"
+        },
+        {
+          "cost_usd": 0.1,
+          "t": 206.0,
+          "tool": "web_search"
+        },
+        {
+          "cost_usd": 0.05,
+          "t": 223.0,
+          "tool": "sql_query"
+        },
+        {
+          "cost_usd": 0.08,
+          "t": 238.0,
+          "tool": "sql_query"
+        },
+        {
+          "cost_usd": 0.15,
+          "t": 251.0,
+          "tool": "sql_query"
+        },
+        {
+          "cost_usd": 0.15,
+          "t": 268.0,
+          "tool": "web_search"
+        },
+        {
+          "cost_usd": 0.18,
+          "t": 279.0,
+          "tool": "code_exec"
+        }
+      ],
+      "label": "normal",
+      "trace_id": "normal-1"
+    },
+    {
+      "events": [
+        {
+          "cost_usd": 0.05,
+          "t": 0.0,
+          "tool": "sql_query"
+        },
+        {
+          "cost_usd": 0.15,
+          "t": 17.0,
+          "tool": "doc_read"
+        },
+        {
+          "cost_usd": 0.12,
+          "t": 34.0,
+          "tool": "doc_read"
+        },
+        {
+          "cost_usd": 0.18,
+          "t": 51.0,
+          "tool": "web_search"
+        },
+        {
+          "cost_usd": 0.12,
+          "t": 68.0,
+          "tool": "web_search"
+        },
+        {
+          "cost_usd": 0.05,
+          "t": 87.0,
+          "tool": "web_search"
+        },
+        {
+          "cost_usd": 0.08,
+          "t": 104.0,
+          "tool": "web_search"
+        },
+        {
+          "cost_usd": 0.05,
+          "t": 115.0,
+          "tool": "sql_query"
+        },
+        {
+          "cost_usd": 0.08,
+          "t": 130.0,
+          "tool": "web_search"
+        },
+        {
+          "cost_usd": 0.22,
+          "t": 147.0,
+          "tool": "code_exec"
+        },
+        {
+          "cost_usd": 0.18,
+          "t": 162.0,
+          "tool": "code_exec"
+        },
+        {
+          "cost_usd": 0.05,
+          "t": 179.0,
+          "tool": "sql_query"
+        },
+        {
+          "cost_usd": 0.22,
+          "t": 190.0,
+          "tool": "code_exec"
+        },
+        {
+          "cost_usd": 0.05,
+          "t": 207.0,
+          "tool": "web_search"
+        },
+        {
+          "cost_usd": 0.22,
+          "t": 220.0,
+          "tool": "web_search"
+        },
+        {
+          "cost_usd": 0.28,
+          "t": 239.0,
+          "tool": "doc_read"
+        },
+        {
+          "cost_usd": 0.08,
+          "t": 258.0,
+          "tool": "doc_read"
+        },
+        {
+          "cost_usd": 0.12,
+          "t": 275.0,
+          "tool": "image_gen"
+        },
+        {
+          "cost_usd": 0.08,
+          "t": 290.0,
+          "tool": "sql_query"
+        },
+        {
+          "cost_usd": 0.08,
+          "t": 303.0,
+          "tool": "web_search"
+        }
+      ],
+      "label": "normal",
+      "trace_id": "normal-2"
+    },
+    {
+      "events": [
+        {
+          "cost_usd": 0.28,
+          "t": 0.0,
+          "tool": "doc_read"
+        },
+        {
+          "cost_usd": 0.1,
+          "t": 17.0,
+          "tool": "image_gen"
+        },
+        {
+          "cost_usd": 0.1,
+          "t": 28.0,
+          "tool": "doc_read"
+        },
+        {
+          "cost_usd": 0.08,
+          "t": 39.0,
+          "tool": "web_search"
+        },
+        {
+          "cost_usd": 0.28,
+          "t": 56.0,
+          "tool": "web_search"
+        },
+        {
+          "cost_usd": 0.12,
+          "t": 75.0,
+          "tool": "image_gen"
+        },
+        {
+          "cost_usd": 0.15,
+          "t": 94.0,
+          "tool": "image_gen"
+        },
+        {
+          "cost_usd": 0.12,
+          "t": 113.0,
+          "tool": "web_search"
+        },
+        {
+          "cost_usd": 0.28,
+          "t": 126.0,
+          "tool": "image_gen"
+        },
+        {
+          "cost_usd": 0.22,
+          "t": 145.0,
+          "tool": "sql_query"
+        },
+        {
+          "cost_usd": 0.22,
+          "t": 162.0,
+          "tool": "web_search"
+        },
+        {
+          "cost_usd": 0.1,
+          "t": 179.0,
+          "tool": "sql_query"
+        },
+        {
+          "cost_usd": 0.05,
+          "t": 198.0,
+          "tool": "sql_query"
+        },
+        {
+          "cost_usd": 0.1,
+          "t": 217.0,
+          "tool": "sql_query"
+        },
+        {
+          "cost_usd": 0.18,
+          "t": 232.0,
+          "tool": "sql_query"
+        },
+        {
+          "cost_usd": 0.22,
+          "t": 243.0,
+          "tool": "sql_query"
+        },
+        {
+          "cost_usd": 0.05,
+          "t": 262.0,
+          "tool": "doc_read"
+        },
+        {
+          "cost_usd": 0.08,
+          "t": 279.0,
+          "tool": "doc_read"
+        },
+        {
+          "cost_usd": 0.18,
+          "t": 296.0,
+          "tool": "web_search"
+        },
+        {
+          "cost_usd": 0.22,
+          "t": 313.0,
+          "tool": "code_exec"
+        }
+      ],
+      "label": "normal",
+      "trace_id": "normal-3"
+    },
+    {
+      "events": [
+        {
+          "cost_usd": 0.1,
+          "t": 0.0,
+          "tool": "image_gen"
+        },
+        {
+          "cost_usd": 0.15,
+          "t": 15.0,
+          "tool": "doc_read"
+        },
+        {
+          "cost_usd": 0.18,
+          "t": 32.0,
+          "tool": "web_search"
+        },
+        {
+          "cost_usd": 0.22,
+          "t": 49.0,
+          "tool": "doc_read"
+        },
+        {
+          "cost_usd": 0.18,
+          "t": 62.0,
+          "tool": "code_exec"
+        },
+        {
+          "cost_usd": 0.28,
+          "t": 79.0,
+          "tool": "sql_query"
+        },
+        {
+          "cost_usd": 0.15,
+          "t": 90.0,
+          "tool": "web_search"
+        },
+        {
+          "cost_usd": 0.05,
+          "t": 105.0,
+          "tool": "image_gen"
+        },
+        {
+          "cost_usd": 0.1,
+          "t": 122.0,
+          "tool": "web_search"
+        },
+        {
+          "cost_usd": 0.08,
+          "t": 137.0,
+          "tool": "web_search"
+        },
+        {
+          "cost_usd": 0.18,
+          "t": 152.0,
+          "tool": "doc_read"
+        },
+        {
+          "cost_usd": 0.12,
+          "t": 167.0,
+          "tool": "code_exec"
+        },
+        {
+          "cost_usd": 0.15,
+          "t": 182.0,
+          "tool": "image_gen"
+        },
+        {
+          "cost_usd": 0.28,
+          "t": 195.0,
+          "tool": "image_gen"
+        },
+        {
+          "cost_usd": 0.15,
+          "t": 208.0,
+          "tool": "code_exec"
+        },
+        {
+          "cost_usd": 0.08,
+          "t": 227.0,
+          "tool": "sql_query"
+        },
+        {
+          "cost_usd": 0.22,
+          "t": 244.0,
+          "tool": "doc_read"
+        },
+        {
+          "cost_usd": 0.1,
+          "t": 257.0,
+          "tool": "doc_read"
+        },
+        {
+          "cost_usd": 0.28,
+          "t": 270.0,
+          "tool": "doc_read"
+        },
+        {
+          "cost_usd": 0.28,
+          "t": 289.0,
+          "tool": "code_exec"
+        }
+      ],
+      "label": "normal",
+      "trace_id": "normal-4"
+    },
+    {
+      "events": [
+        {
+          "cost_usd": 0.12,
+          "t": 0.0,
+          "tool": "doc_read"
+        },
+        {
+          "cost_usd": 0.18,
+          "t": 14.0,
+          "tool": "web_search"
+        },
+        {
+          "cost_usd": 0.1,
+          "t": 29.0,
+          "tool": "sql_query"
+        },
+        {
+          "cost_usd": 0.15,
+          "t": 45.0,
+          "tool": "doc_read"
+        },
+        {
+          "cost_usd": 0.2,
+          "t": 60.0,
+          "tool": "web_search"
+        },
+        {
+          "cost_usd": 0.2,
+          "t": 120.0,
+          "tool": "image_gen"
+        },
+        {
+          "cost_usd": 0.2,
+          "t": 120.0,
+          "tool": "image_gen"
+        },
+        {
+          "cost_usd": 0.2,
+          "t": 120.0,
+          "tool": "image_gen"
+        },
+        {
+          "cost_usd": 0.2,
+          "t": 120.0,
+          "tool": "image_gen"
+        },
+        {
+          "cost_usd": 0.2,
+          "t": 120.0,
+          "tool": "image_gen"
+        },
+        {
+          "cost_usd": 0.2,
+          "t": 120.5,
+          "tool": "image_gen"
+        },
+        {
+          "cost_usd": 0.2,
+          "t": 120.5,
+          "tool": "image_gen"
+        },
+        {
+          "cost_usd": 0.2,
+          "t": 120.5,
+          "tool": "image_gen"
+        },
+        {
+          "cost_usd": 0.2,
+          "t": 120.5,
+          "tool": "image_gen"
+        },
+        {
+          "cost_usd": 0.2,
+          "t": 120.5,
+          "tool": "image_gen"
+        },
+        {
+          "cost_usd": 0.2,
+          "t": 121.0,
+          "tool": "image_gen"
+        },
+        {
+          "cost_usd": 0.2,
+          "t": 121.0,
+          "tool": "image_gen"
+        },
+        {
+          "cost_usd": 0.2,
+          "t": 121.0,
+          "tool": "image_gen"
+        },
+        {
+          "cost_usd": 0.2,
+          "t": 121.0,
+          "tool": "image_gen"
+        },
+        {
+          "cost_usd": 0.2,
+          "t": 121.0,
+          "tool": "image_gen"
+        },
+        {
+          "cost_usd": 0.2,
+          "t": 121.5,
+          "tool": "image_gen"
+        },
+        {
+          "cost_usd": 0.2,
+          "t": 121.5,
+          "tool": "image_gen"
+        },
+        {
+          "cost_usd": 0.2,
+          "t": 121.5,
+          "tool": "image_gen"
+        },
+        {
+          "cost_usd": 0.2,
+          "t": 121.5,
+          "tool": "image_gen"
+        },
+        {
+          "cost_usd": 0.2,
+          "t": 121.5,
+          "tool": "image_gen"
+        },
+        {
+          "cost_usd": 0.12,
+          "t": 140.0,
+          "tool": "doc_read"
+        },
+        {
+          "cost_usd": 0.15,
+          "t": 156.0,
+          "tool": "web_search"
+        },
+        {
+          "cost_usd": 0.1,
+          "t": 172.0,
+          "tool": "sql_query"
+        },
+        {
+          "cost_usd": 0.22,
+          "t": 188.0,
+          "tool": "code_exec"
+        },
+        {
+          "cost_usd": 0.08,
+          "t": 204.0,
+          "tool": "doc_read"
+        },
+        {
+          "cost_usd": 0.18,
+          "t": 220.0,
+          "tool": "web_search"
+        }
+      ],
+      "label": "burst",
+      "trace_id": "burst-1"
+    }
+  ]
+}
