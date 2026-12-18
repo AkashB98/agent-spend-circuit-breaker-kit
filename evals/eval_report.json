@@ -1,0 +1,66 @@
+{
+  "passed": 12,
+  "results": [
+    {
+      "detail": "trip_index=24",
+      "eval": "E1_runaway_trips_default",
+      "pass": true
+    },
+    {
+      "detail": "overspend=$5.0",
+      "eval": "E2_headline_overspend_pinned",
+      "pass": true
+    },
+    {
+      "detail": "normals=4",
+      "eval": "E3_normal_traces_never_trip",
+      "pass": true
+    },
+    {
+      "detail": "burst spend exceeds the threshold yet does not trip",
+      "eval": "E4_burst_control_does_not_trip",
+      "pass": true
+    },
+    {
+      "detail": "entries=25",
+      "eval": "E5_audit_log_complete",
+      "pass": true
+    },
+    {
+      "detail": "velocity trips at 24, per-run cap baseline at 41, per-tool cap baseline at 25",
+      "eval": "E6_baselines_pinned",
+      "pass": true
+    },
+    {
+      "detail": "",
+      "eval": "E7_sweep_shape_and_safety",
+      "pass": true
+    },
+    {
+      "detail": "tripped range $3.0-$8.25, missed settings=2",
+      "eval": "E8_sweep_overspend_range",
+      "pass": true
+    },
+    {
+      "detail": "",
+      "eval": "E9_fixtures_regenerate_exactly",
+      "pass": true
+    },
+    {
+      "detail": "",
+      "eval": "E10_config_validation",
+      "pass": true
+    },
+    {
+      "detail": "(0, 1, 2)",
+      "eval": "E11_cli_check_exit_codes",
+      "pass": true
+    },
+    {
+      "detail": "",
+      "eval": "E12_determinism",
+      "pass": true
+    }
+  ],
+  "total": 12
+}
